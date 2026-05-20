@@ -1,6 +1,3 @@
-import { useState } from "react";
-import "./App.css"
-
 // Demo JSX
   // let today = new Date().toDateString();
   // let time  = new Date().toLocaleTimeString();
@@ -31,6 +28,8 @@ import "./App.css"
   //   )
   // }
 
+import { useState } from "react";
+import "./App.css"
 
 // Assignment
 const welcomeTitle = ["Welcome React", "My first app", "This is my JSX"];
