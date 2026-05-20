@@ -1,0 +1,27 @@
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  margin: auto;
+  border-radius: 10px;
+  width: auto;
+  color: black;
+}
+
+h1{
+  color: black;
+}
+
+h2 {
+  color: black;
+}
+.pfpAvatar{
+  width: 100px;
+}
+
+#followBtn{
+  padding: 5px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+}
